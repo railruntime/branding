@@ -10,7 +10,7 @@ Use **RailRuntime** as one word with two capital Rs. Reserve **RR** for compact 
 
 The off-white value is a working choice. Try Inter for headings and JetBrains Mono for identifiers. Use text or symbols alongside color for status. Keep the identity distinct from operating signals and avoid implying certification.
 
-Explore a track and play symbol with a simple wordmark. Check small avatars, monochrome printing and contrast before approval. Name clearance, usage terms and final artwork remain open.
+Explore a track and play symbol with a simple wordmark. Check small avatars, monochrome printing and contrast before approval. Name clearance and final artwork remain open. Follow the [usage policy](BRAND_USAGE.md).
 
 ## Local concept review
 
